@@ -43,9 +43,3 @@ dotnet publish src/MouseBorder -c Release -r win-x64 --self-contained true -o ar
 ```
 
 The app uses C#, WinForms, and Win32 with no third-party NuGet dependencies. MouseBorder is an independent companion and is not affiliated with Microsoft or PowerToys.
-
-## Українською
-
-MouseBorder показує зелену рамку на активному екрані, коли Mouse Without Borders перемикає керування між ПК. Щоб встановити утиліту, розпакуйте весь архів `MouseBorder-win-x64.zip` із [Releases](https://github.com/movavok/MouseBorder/releases/latest) у `%LOCALAPPDATA%\Programs\MouseBorder` **на обох комп’ютерах** і запустіть `MouseBorder.exe`.
-
-У треї виберіть **Test border** для перевірки, **Settings** для налаштування рамки та **Start with Windows** для автозапуску. Для видалення вимкніть автозапуск, виберіть **Exit** і видаліть папку програми. За потреби видаліть і налаштування: `%LOCALAPPDATA%\MouseBorder`.
