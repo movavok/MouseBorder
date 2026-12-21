@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/MouseBorder/MouseBorder.csproj" />
+  <Project Path="tests/MouseBorder.Tests/MouseBorder.Tests.csproj" />
+</Solution>

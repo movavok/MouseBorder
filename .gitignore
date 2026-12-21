@@ -1,0 +1,24 @@
+# .NET / MSBuild output (including publish folders)
+[Bb]in/
+[Oo]bj/
+/artifacts/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+*.binlog
+
+# Local IDE state and user-specific publish settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.pubxml.user
+
+# Windows Explorer metadata
+Thumbs.db
+Desktop.ini
